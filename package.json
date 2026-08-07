@@ -1,0 +1,30 @@
+{
+  "name": "lifesteal-clan-bot",
+  "version": "1.0.0",
+  "description": "Professional Discord LifeSteal Clan Management Bot with full dashboard, buttons, modals, and MongoDB",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "lifesteal",
+    "clans",
+    "mongodb",
+    "dashboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.9.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

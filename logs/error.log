@@ -1,0 +1,8 @@
+[2026-08-07T19:05:20.690Z] [ERROR] Test error message
+[2026-08-07T19:07:40.116Z] [ERROR] ❌ MongoDB connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+[2026-08-07T19:07:40.117Z] [ERROR] Fatal error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+[2026-08-07T19:07:40.117Z] [ERROR] MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (C:\Users\host_\OneDrive\Desktop\lifesteal-clan-bot\node_modules\mongoose\lib\connection.js:1169:11)
+    at NativeConnection.openUri (C:\Users\host_\OneDrive\Desktop\lifesteal-clan-bot\node_modules\mongoose\lib\connection.js:1100:11)
+    at async Object.connect (C:\Users\host_\OneDrive\Desktop\lifesteal-clan-bot\src\Database\connection.js:14:7)
+    at async main (C:\Users\host_\OneDrive\Desktop\lifesteal-clan-bot\src\index.js:21:3)
